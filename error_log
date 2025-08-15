@@ -1,0 +1,45 @@
+[11-Aug-2025 08:02:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/connection.php:5
+Stack trace:
+#0 /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/connection.php(5): mysqli_connect()
+#1 /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/signup.php(2): include('/home/bhutum/pu...')
+#2 {main}
+  thrown in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/connection.php on line 5
+[11-Aug-2025 08:02:07 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/connection.php:5
+Stack trace:
+#0 /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/connection.php(5): mysqli_connect()
+#1 /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/signup.php(2): include('/home/bhutum/pu...')
+#2 {main}
+  thrown in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/connection.php on line 5
+[11-Aug-2025 08:03:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/connection.php:5
+Stack trace:
+#0 /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/connection.php(5): mysqli_connect()
+#1 /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/signup.php(2): include('/home/bhutum/pu...')
+#2 {main}
+  thrown in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/connection.php on line 5
+[11-Aug-2025 13:30:46 UTC] PHP Warning:  Undefined array key "name" in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/profile.php on line 8
+[11-Aug-2025 13:30:46 UTC] PHP Warning:  Undefined array key "name" in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/profile.php on line 80
+[11-Aug-2025 13:30:46 UTC] PHP Warning:  Undefined array key "email" in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/profile.php on line 81
+[11-Aug-2025 13:30:46 UTC] PHP Warning:  Undefined array key "gender" in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/profile.php on line 82
+[11-Aug-2025 13:30:46 UTC] PHP Warning:  Undefined array key "gender" in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/profile.php on line 83
+[11-Aug-2025 13:30:46 UTC] PHP Warning:  Undefined array key "email" in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/profile.php on line 113
+[11-Aug-2025 13:30:52 UTC] PHP Warning:  Undefined array key "name" in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/profile.php on line 8
+[11-Aug-2025 13:30:52 UTC] PHP Warning:  Undefined array key "name" in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/profile.php on line 80
+[11-Aug-2025 13:30:52 UTC] PHP Warning:  Undefined array key "email" in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/profile.php on line 81
+[11-Aug-2025 13:30:52 UTC] PHP Warning:  Undefined array key "gender" in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/profile.php on line 82
+[11-Aug-2025 13:30:52 UTC] PHP Warning:  Undefined array key "gender" in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/profile.php on line 83
+[11-Aug-2025 13:30:52 UTC] PHP Warning:  Undefined array key "email" in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/profile.php on line 113
+[13-Aug-2025 05:42:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/fooddonateform.php:8
+Stack trace:
+#0 /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/fooddonateform.php(8): mysqli_connect()
+#1 {main}
+  thrown in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/fooddonateform.php on line 8
+[13-Aug-2025 05:44:39 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/fooddonateform.php:8
+Stack trace:
+#0 /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/fooddonateform.php(8): mysqli_connect()
+#1 {main}
+  thrown in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/fooddonateform.php on line 8
+[13-Aug-2025 05:44:49 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/fooddonateform.php:8
+Stack trace:
+#0 /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/fooddonateform.php(8): mysqli_connect()
+#1 {main}
+  thrown in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/fooddonateform.php on line 8

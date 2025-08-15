@@ -1,0 +1,53 @@
+[11-Aug-2025 08:04:58 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/connection.php:5
+Stack trace:
+#0 /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/connection.php(5): mysqli_connect()
+#1 /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/signup.php(5): include('/home/bhutum/pu...')
+#2 {main}
+  thrown in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/connection.php on line 5
+[11-Aug-2025 08:05:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/connection.php:5
+Stack trace:
+#0 /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/connection.php(5): mysqli_connect()
+#1 /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/signup.php(5): include('/home/bhutum/pu...')
+#2 {main}
+  thrown in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/connection.php on line 5
+[11-Aug-2025 08:05:36 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/connection.php:5
+Stack trace:
+#0 /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/connection.php(5): mysqli_connect()
+#1 /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/signup.php(5): include('/home/bhutum/pu...')
+#2 {main}
+  thrown in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/connection.php on line 5
+[13-Aug-2025 05:52:40 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/admin.php:29
+Stack trace:
+#0 /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/admin.php(29): mysqli_connect()
+#1 {main}
+  thrown in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/admin.php on line 29
+[13-Aug-2025 05:53:52 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/admin.php:29
+Stack trace:
+#0 /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/admin.php(29): mysqli_connect()
+#1 {main}
+  thrown in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/admin.php on line 29
+[13-Aug-2025 05:54:25 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/admin.php:29
+Stack trace:
+#0 /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/admin.php(29): mysqli_connect()
+#1 {main}
+  thrown in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/admin.php on line 29
+[13-Aug-2025 05:54:47 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/admin.php:29
+Stack trace:
+#0 /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/admin.php(29): mysqli_connect()
+#1 {main}
+  thrown in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/admin.php on line 29
+[13-Aug-2025 05:54:56 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/admin.php:29
+Stack trace:
+#0 /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/admin.php(29): mysqli_connect()
+#1 {main}
+  thrown in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/admin.php on line 29
+[13-Aug-2025 05:55:40 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/admin.php:29
+Stack trace:
+#0 /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/admin.php(29): mysqli_connect()
+#1 {main}
+  thrown in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/admin.php on line 29
+[13-Aug-2025 05:56:21 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/donate.php:29
+Stack trace:
+#0 /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/donate.php(29): mysqli_connect()
+#1 {main}
+  thrown in /home/bhutum/public_html/hackheritage2025.sabyasachiganguli.com/admin/donate.php on line 29
